@@ -1,5 +1,5 @@
 import os
-import fitz  # PyMuPDF kütüphanesini bu isimle içe aktarırız
+import fitz  
 
 class DocumentParser:
     def __init__(self, chunk_size=250, overlap=50):
